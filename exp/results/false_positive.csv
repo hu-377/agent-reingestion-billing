@@ -1,0 +1,5 @@
+model,strategy,turn,prompt_tokens,cached_tokens,reasoning_tokens,rejected,final_answer
+xing4.1-preview,retain_raw,1,190,0,36,0,False
+xing4.1-preview,retain_raw,2,358,256,131,0,True
+xing4.1-preview,boundary,1,190,0,39,0,False
+xing4.1-preview,boundary,2,368,256,47,0,True

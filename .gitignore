@@ -1,0 +1,28 @@
+# project data
+.workbuddy/
+AI安全文章_实验设计_v1.md
+
+# python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# temp artifacts
+exp/shots/
+exp/results/figs/
+*.bak
+*.tmp
+nohup.out
+
+# local env
+.env
+.env.*
+exp/figs/
+article/
+
+# browser test profile
+.edge-profile/
+
+# rendered preview pages
+exp/results/view*.html
